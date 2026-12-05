@@ -1,19 +1,18 @@
 # _dev_JaneStreet_SoftwareEngineer_4274288002
 
-Role-focused portfolio for Dev Kumar. Static HTML, CSS, and JavaScript with animated research visuals, rotating text, a process diagram, project filters, and responsive layout. No LinkedIn link or footer. All 15 professional experience bullets from the attached résumé are included, along with the 22 project source links from the request. Technical demos appear only for supplied demo URLs.
+Portfolio for Dev Kumar, tailored to the **Software Engineer** opportunity at **Jane Street**. Contains all 15 experience bullets from the attached resume, the provided project source links, and demos only where the user supplied a demo URL. Contact email `devpatna2017@gmail.com` is taken from the resume heading. No LinkedIn or footer.
 
-## Role and company research
+## Company and role research
 
-**Role context.** The NYC Software Engineer role builds systems and tools used throughout the firm, from trading and risk to foundational infrastructure. Jane Street highlights OCaml and functional programming, Python for data analysis and ML, open-source work, and close collaboration in small teams.
+Jane Street describes software engineering as central to its research-driven trading business. The posting highlights functional programming and OCaml, Python for research/data analysis and ML, a broad range of technical interests, and collaboration in small teams; engineers are not expected to arrive with prior finance or OCaml experience.
 
-**Résumé fit and portfolio choices.** The résumé brings a distinctive mix of typed functional OCaml and DSL design, low-latency trading systems, Python research tooling, Linux operations, and open-source-aware practices. The site foregrounds correctness, legible domain models, and collaborative ownership.
+**Résumé evidence:** experience details and metrics shown are transcribed from the supplied resume and have not been independently verified.
 
-Official sources reviewed:
+## Sources
 
-- [Jane Street — Software Engineer, New York](https://www.janestreet.com/join-jane-street/position/4274288002/)
-- [Jane Street — Technology](https://www.janestreet.com/technology/)
-- [Jane Street — firm overview](https://www.janestreet.com/what-we-do/overview/)
+- [Role posting](https://www.janestreet.com/join-jane-street/position/4274288002/)
+- [Company overview](https://www.janestreet.com/)
 
 ## Publish
 
-GitHub Actions deploys the static website to GitHub Pages on pushes to `main`.
+GitHub Actions deploys this static site to GitHub Pages on pushes to `main`.
